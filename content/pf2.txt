@@ -1,0 +1,23 @@
+"gamemounting.txt"
+{
+	"Pre-Fortress 2"
+	{
+		"appid"	"243750"
+		"required"	"0"
+		"sourcemod"	"1"
+		"showinmenu"	"1"
+		"contenttag"	"pf2"
+
+		"paths"
+		{
+			"path"			"pf2"
+			"path"			"pf2/pf2_hotfix.vpk"
+			"path"			"pf2/pf2_patch.vpk"
+			"path"			"pf2/pf2_misc.vpk"
+			"path"			"pf2/pf2_sound.vpk"
+			"path"			"pf2/pf2_textures.vpk"
+			"path"			"pf2/pf2_models.vpk"
+			"path"			"pf2/pf2_scripts.vpk"
+		}
+	}
+}

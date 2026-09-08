@@ -1,0 +1,15 @@
+"gamemounting.txt"
+{
+	"Half-Life 2"
+	{
+		"appid"		"280"
+		"required"	"0"
+		
+		"paths"
+		{
+			"path"			"hl1/hl1_sound_vo_english.vpk"
+			"path"			"hl1/hl1_pak.vpk"
+			"path"			"hl1"
+		}
+	}
+}

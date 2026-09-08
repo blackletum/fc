@@ -1,0 +1,29 @@
+"gamemounting.txt"
+{
+	"Swelter"
+	{
+		"gametitle"		"Swelter"
+		"appid"			"1815330"
+		"showinmenu"	"1"
+		"soundscriptsinvpk" "1"
+
+		"paths"
+		{
+			"path"			"ep2/ep2_pak_dir.vpk"
+			"path"			"ep2/ep2_english_dir.vpk"
+			"path"			"episodic/ep1_pak_dir.vpk"
+			"path"			"episodic/ep1_english_dir.vpk"
+			"path"			"hl2/hl2_misc_dir.vpk"
+			"path"			"hl2/hl2_sound_misc_dir.vpk"
+			"path"			"hl2/hl2_sound_vo_english_dir.vpk"
+			"path"			"hl2/hl2_textures_dir.vpk"
+			"path"			"hl2/hl2_pak_dir.vpk"
+			"path"			"hl2/hl2_english_dir.vpk"
+			"path"			"Swelter/swelter_models_dir.vpk"
+			"path"			"Swelter/swelter_materials_dir.vpk"
+			"path"			"Swelter/swelter_pack_lang_english_dir.vpk"
+			"path"			"Swelter/swelter_pack_lang_voice_english_dir.vpk"
+			"path"			"Swelter"
+		}
+	}
+}
