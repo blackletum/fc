@@ -725,13 +725,13 @@
 
 	"rndwave"			
 	{
-		"wave"		"vo/civilian_PainCrticialDeath01.wav"
-		"wave"		"vo/civilian_PainCrticialDeath02.wav"
-		"wave"		"vo/civilian_PainCrticialDeath03.wav"
-		"wave"		"vo/civilian_PainCrticialDeath04.wav"
-		"wave"		"vo/civilian_PainCrticialDeath05.wav"
-		"wave"		"vo/civilian_PainCrticialDeath06.wav"
-		"wave"		"vo/civilian_PainCrticialDeath07.wav"
+		"wave"		"vo/civilian_paincriticaldeath01.wav"
+		"wave"		"vo/civilian_paincriticaldeath02.wav"
+		"wave"		"vo/civilian_paincriticaldeath03.wav"
+		"wave"		"vo/civilian_paincriticaldeath04.wav"
+		"wave"		"vo/civilian_paincriticaldeath05.wav"
+		"wave"		"vo/civilian_paincriticaldeath06.wav"
+		"wave"		"vo/civilian_paincriticaldeath07.wav"
 	}
 }
 
@@ -745,13 +745,13 @@
 
 	"rndwave"			
 	{
-		"wave"		"vo/civilian_PainCrticialDeath01.wav"
-		"wave"		"vo/civilian_PainCrticialDeath02.wav"
-		"wave"		"vo/civilian_PainCrticialDeath03.wav"
-		"wave"		"vo/civilian_PainCrticialDeath04.wav"
-		"wave"		"vo/civilian_PainCrticialDeath05.wav"
-		"wave"		"vo/civilian_PainCrticialDeath06.wav"
-		"wave"		"vo/civilian_PainCrticialDeath07.wav"
+		"wave"		"vo/civilian_paincriticaldeath01.wav"
+		"wave"		"vo/civilian_paincriticaldeath02.wav"
+		"wave"		"vo/civilian_paincriticaldeath03.wav"
+		"wave"		"vo/civilian_paincriticaldeath04.wav"
+		"wave"		"vo/civilian_paincriticaldeath05.wav"
+		"wave"		"vo/civilian_paincriticaldeath06.wav"
+		"wave"		"vo/civilian_paincriticaldeath07.wav"
 	}
 }
 
